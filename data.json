@@ -38,9 +38,9 @@
   },
   "dynamic": {
     "milestone_banner": {
-      "text": "On October 2026, General Fusion reported electron temperatures exceeding 1 keV and claimed a 'world first' milestone, while ITER completed delivery of all vacuum vessel sectors needed for core machine assembly.",
-      "highlight": "General Fusion claims 'world first' milestone",
-      "last_updated": "2026-11-01"
+      "text": "Helion began construction on its first commercial fusion power plant in November 2026, while Focused Energy closed $240M in May 2026 marking the largest Series A in fusion history.",
+      "highlight": "first commercial fusion power plant",
+      "last_updated": "2026-12-02"
     },
     "companies": {
       "kstar": {
@@ -49,7 +49,7 @@
         "flag": "active",
         "status_label": "Record Set",
         "status_class": "active",
-        "description": "KSTAR achieved a 48-second plasma hold at 100 million degrees in its upgraded full tungsten divertor environment, continuing progress toward its 300-second target. The facility has surpassed 20,000 total experiments and continues advancing long-pulse plasma operation research.",
+        "description": "KSTAR continues 2024 plasma experiments with its upgraded tungsten divertor, building on its 48-second plasma hold record at 100 million degrees. The facility advances toward its 300-second target as part of ongoing long-pulse plasma operation research.",
         "metrics": [
           {
             "val": "48s",
@@ -64,7 +64,7 @@
             "key": "FUNDING"
           }
         ],
-        "last_updated": "2026-11-01"
+        "last_updated": "2026-12-02"
       },
       "cfs": {
         "name": "Commonwealth Fusion",
@@ -72,10 +72,10 @@
         "flag": "active",
         "status_label": "Advancing",
         "status_class": "active",
-        "description": "CFS secures $85M for fusion-ready semiconductor development while partnering with Siemens and NVIDIA on AI-powered digital twins for ARC commercial plant. SPARC construction continues toward 2027 first plasma with five peer-reviewed papers validating ARC physics published.",
+        "description": "CFS raises $1B in August 2026 bringing total capital to $4B, while placing largest HTS tape order with Fujikura to accelerate ARC development. Company secures $85M DOC semiconductor R&D commitment and leads Genesis Mission AI digital twin project as SPARC targets 2027 first plasma.",
         "metrics": [
           {
-            "val": "$5B+",
+            "val": "$4B+",
             "key": "TOTAL RAISED"
           },
           {
@@ -83,57 +83,57 @@
             "key": "FIRST PLASMA"
           },
           {
-            "val": "$85M",
-            "key": "SEMICONDUCTOR R&D"
+            "val": "Fujikura",
+            "key": "HTS TAPE PARTNER"
           }
         ],
-        "last_updated": "2026-11-01"
+        "last_updated": "2026-12-02"
       },
       "helion": {
         "name": "Helion Energy",
         "sub": "Everett, WA",
-        "flag": "watch",
-        "status_label": "Delayed",
-        "status_class": "watch",
-        "description": "Helion quietly shifted its first power timeline in September 2026 while achieving a plasma temperature record. The company raised $465M at a $15.5B valuation in June 2026 and continues advancing toward commercialization with US regulatory licenses cleared.",
+        "flag": "active",
+        "status_label": "Advancing",
+        "status_class": "active",
+        "description": "Helion began construction on its first commercial fusion power plant in November 2026 and continues advancing the Orion program. The company achieved a plasma temperature record earlier this year while progressing toward its Microsoft PPA commitment.",
         "metrics": [
           {
             "val": "$15.5B",
             "key": "VALUATION"
           },
           {
-            "val": "RECORD",
-            "key": "PLASMA TEMP"
+            "val": "STARTED",
+            "key": "PLANT BUILD"
           },
           {
-            "val": "SHIFTED",
+            "val": "2028",
             "key": "FIRST POWER"
           }
         ],
-        "last_updated": "2026-11-01"
+        "last_updated": "2026-12-02"
       },
       "tae": {
         "name": "TAE Technologies / TMTG",
         "sub": "Foothill Ranch, CA · DJT Merger",
         "flag": "deal",
-        "status_label": "Under Review",
+        "status_label": "Merger Pending",
         "status_class": "deal",
-        "description": "TAE Technologies and Trump Media S-4 registration statement remains under SEC review following September 30, 2026 filing. Target close date of mid-2026 has passed with no announced completion; merger awaiting regulatory clearance.",
+        "description": "SEC declared Form S-4 registration statement effective on November 5, 2026, clearing key regulatory hurdle for TAE-TMTG merger. Trump Media reported swing to profitability ahead of merger completion, with final close now imminent.",
         "metrics": [
           {
             "val": "$6B",
             "key": "DEAL VALUE"
           },
           {
-            "val": "S-4 FILED",
+            "val": "S-4 EFFECTIVE",
             "key": "SEC STATUS"
           },
           {
-            "val": "PENDING",
+            "val": "IMMINENT",
             "key": "CLOSE STATUS"
           }
         ],
-        "last_updated": "2026-11-01"
+        "last_updated": "2026-12-02"
       },
       "iter": {
         "name": "ITER",
@@ -141,7 +141,7 @@
         "flag": "active",
         "status_label": "Milestone Achieved",
         "status_class": "active",
-        "description": "Europe delivers final vacuum vessel sector, completing all major components needed for ITER's core machine assembly. Project reports substantial progress in assembly work with 2027 first plasma target on track.",
+        "description": "ITER completes seventh tokamak module installation in most challenging lift yet, lowering 1,400-tonne load with just 5 cm clearance. Project reports strong execution with 2027 first plasma target remaining on track.",
         "metrics": [
           {
             "val": "$22B+",
@@ -152,11 +152,11 @@
             "key": "FIRST PLASMA"
           },
           {
-            "val": "9/9",
-            "key": "VV SECTORS DELIVERED"
+            "val": "7/9",
+            "key": "MODULES INSTALLED"
           }
         ],
-        "last_updated": "2026-11-01"
+        "last_updated": "2026-12-02"
       },
       "east": {
         "name": "EAST / China Program",
@@ -179,7 +179,7 @@
             "key": "RECORD SET"
           }
         ],
-        "last_updated": "2026-11-01"
+        "last_updated": "2026-12-02"
       }
     },
     "timeline": [
@@ -202,9 +202,15 @@
         "status": "done"
       },
       {
+        "date": "NOV 5, 2026",
+        "title": "SEC S-4 Declared Effective",
+        "detail": "SEC declared Form S-4 registration statement effective, clearing key regulatory hurdle. Trump Media reported swing to profitability ahead of merger completion. Shareholder vote and final close now imminent.",
+        "status": "done"
+      },
+      {
         "date": "MID-2026 · PENDING",
         "title": "Shareholder + Regulatory Close",
-        "detail": "SEC S-4 filed September 30, 2026; review ongoing. Truth Social spinoff cancelled; integrated company structure confirmed. Jeff Woodbury appointed TAE President/COO. Trump Jr. joins board. Original mid-2026 close target passed; awaiting SEC approval and shareholder vote. TAE secured strategic Helium-3 supply agreement with Black Moon Energy Corporation.",
+        "detail": "SEC S-4 declared effective November 5, 2026. Truth Social spinoff cancelled; integrated company structure confirmed. Jeff Woodbury appointed TAE President/COO. Trump Jr. joins board. Original mid-2026 close target passed; final close imminent pending shareholder vote. TAE secured strategic Helium-3 supply agreement with Black Moon Energy Corporation.",
         "status": "pending"
       },
       {
@@ -220,7 +226,7 @@
         "status": "future"
       }
     ],
-    "last_auto_update": "2026-11-01",
+    "last_auto_update": "2026-12-02",
     "auto_update_summary": "Auto-updated 6/6 companies via Claude + RSS. Locked fields unchanged."
   }
 }
