@@ -38,9 +38,9 @@
   },
   "dynamic": {
     "milestone_banner": {
-      "text": "Helion began construction on its first commercial fusion power plant in November 2026, while Focused Energy closed $240M in May 2026 marking the largest Series A in fusion history.",
-      "highlight": "first commercial fusion power plant",
-      "last_updated": "2026-12-02"
+      "text": "Zap Energy achieved two major DOE milestones for plasma pressure and stability in December 2026, while Realta Fusion cleared a key heat threshold, as ITER maintains its 2027 first plasma target with Europe's final vacuum vessel section delivered.",
+      "highlight": "Zap Energy achieved two major DOE milestones",
+      "last_updated": "2027-01-01"
     },
     "companies": {
       "kstar": {
@@ -49,7 +49,7 @@
         "flag": "active",
         "status_label": "Record Set",
         "status_class": "active",
-        "description": "KSTAR continues 2024 plasma experiments with its upgraded tungsten divertor, building on its 48-second plasma hold record at 100 million degrees. The facility advances toward its 300-second target as part of ongoing long-pulse plasma operation research.",
+        "description": "KSTAR maintains its 48-second plasma hold record at 100 million degrees achieved in early 2026 with upgraded tungsten divertor walls. The facility continues long-pulse plasma experiments targeting its 300-second operational goal.",
         "metrics": [
           {
             "val": "48s",
@@ -64,15 +64,15 @@
             "key": "FUNDING"
           }
         ],
-        "last_updated": "2026-12-02"
+        "last_updated": "2027-01-01"
       },
       "cfs": {
         "name": "Commonwealth Fusion",
         "sub": "CFS · Cambridge, MA",
         "flag": "active",
-        "status_label": "Advancing",
+        "status_label": "On Track",
         "status_class": "active",
-        "description": "CFS raises $1B in August 2026 bringing total capital to $4B, while placing largest HTS tape order with Fujikura to accelerate ARC development. Company secures $85M DOC semiconductor R&D commitment and leads Genesis Mission AI digital twin project as SPARC targets 2027 first plasma.",
+        "description": "CFS maintains $4B+ funding after August 2026 round and publishes five peer-reviewed papers validating ARC physics while SPARC remains positioned for 2027 first plasma and breakeven demonstration. Company leads Genesis Mission AI digital twin project and attracts significant pre-IPO investor interest.",
         "metrics": [
           {
             "val": "$4B+",
@@ -83,34 +83,34 @@
             "key": "FIRST PLASMA"
           },
           {
-            "val": "Fujikura",
-            "key": "HTS TAPE PARTNER"
+            "val": "Q=2+",
+            "key": "BREAKEVEN TARGET"
           }
         ],
-        "last_updated": "2026-12-02"
+        "last_updated": "2027-01-01"
       },
       "helion": {
         "name": "Helion Energy",
         "sub": "Everett, WA",
-        "flag": "active",
-        "status_label": "Advancing",
-        "status_class": "active",
-        "description": "Helion began construction on its first commercial fusion power plant in November 2026 and continues advancing the Orion program. The company achieved a plasma temperature record earlier this year while progressing toward its Microsoft PPA commitment.",
+        "flag": "watch",
+        "status_label": "Delayed",
+        "status_class": "watch",
+        "description": "Helion continues construction on its first commercial fusion plant but shifted its timeline in September 2026, raising questions about the 2028 first-power target for its Microsoft PPA. The company secured $465M in new funding at a $15.5B valuation while advancing the Orion fusion program.",
         "metrics": [
           {
             "val": "$15.5B",
             "key": "VALUATION"
           },
           {
-            "val": "STARTED",
-            "key": "PLANT BUILD"
+            "val": "BUILDING",
+            "key": "PLANT STATUS"
           },
           {
-            "val": "2028",
+            "val": "TBD",
             "key": "FIRST POWER"
           }
         ],
-        "last_updated": "2026-12-02"
+        "last_updated": "2027-01-01"
       },
       "tae": {
         "name": "TAE Technologies / TMTG",
@@ -118,33 +118,33 @@
         "flag": "deal",
         "status_label": "Merger Pending",
         "status_class": "deal",
-        "description": "SEC declared Form S-4 registration statement effective on November 5, 2026, clearing key regulatory hurdle for TAE-TMTG merger. Trump Media reported swing to profitability ahead of merger completion, with final close now imminent.",
+        "description": "Trump Media shareholders approved TAE Technologies merger on December 15, 2026, following S-4 effectiveness in November. Final merger close expected imminently with all regulatory and shareholder approvals secured.",
         "metrics": [
           {
             "val": "$6B",
             "key": "DEAL VALUE"
           },
           {
-            "val": "S-4 EFFECTIVE",
-            "key": "SEC STATUS"
+            "val": "APPROVED",
+            "key": "SHAREHOLDER VOTE"
           },
           {
-            "val": "IMMINENT",
-            "key": "CLOSE STATUS"
+            "val": "CLOSE PENDING",
+            "key": "MERGER STATUS"
           }
         ],
-        "last_updated": "2026-12-02"
+        "last_updated": "2027-01-01"
       },
       "iter": {
         "name": "ITER",
         "sub": "Cadarache, France · International",
         "flag": "active",
-        "status_label": "Milestone Achieved",
+        "status_label": "On Track",
         "status_class": "active",
-        "description": "ITER completes seventh tokamak module installation in most challenging lift yet, lowering 1,400-tonne load with just 5 cm clearance. Project reports strong execution with 2027 first plasma target remaining on track.",
+        "description": "Europe delivers final vacuum vessel section as ITER maintains 2027 first plasma target. EU expands fusion investments beyond ITER while the project continues tokamak assembly with 8 of 9 modules now in progress.",
         "metrics": [
           {
-            "val": "$22B+",
+            "val": "€22B",
             "key": "BUDGET"
           },
           {
@@ -152,11 +152,11 @@
             "key": "FIRST PLASMA"
           },
           {
-            "val": "7/9",
+            "val": "8/9",
             "key": "MODULES INSTALLED"
           }
         ],
-        "last_updated": "2026-12-02"
+        "last_updated": "2027-01-01"
       },
       "east": {
         "name": "EAST / China Program",
@@ -164,7 +164,7 @@
         "flag": "active",
         "status_label": "Record Set",
         "status_class": "active",
-        "description": "EAST tokamak exceeded the Greenwald density limit in January 2026, achieving plasma densities previously considered theoretically impossible. China maintains global leadership in high-density sustained plasma research under its $1.5B 14th Five-Year Plan fusion program.",
+        "description": "EAST tokamak maintains global leadership after breaking the Greenwald density limit in January 2026, achieving plasma densities previously considered theoretically impossible. China continues advancing high-density sustained plasma research under its $1.5B 14th Five-Year Plan fusion program.",
         "metrics": [
           {
             "val": "$1.5B",
@@ -179,7 +179,7 @@
             "key": "RECORD SET"
           }
         ],
-        "last_updated": "2026-12-02"
+        "last_updated": "2027-01-01"
       }
     },
     "timeline": [
@@ -208,10 +208,10 @@
         "status": "done"
       },
       {
-        "date": "MID-2026 · PENDING",
+        "date": "DEC 15, 2026",
         "title": "Shareholder + Regulatory Close",
-        "detail": "SEC S-4 declared effective November 5, 2026. Truth Social spinoff cancelled; integrated company structure confirmed. Jeff Woodbury appointed TAE President/COO. Trump Jr. joins board. Original mid-2026 close target passed; final close imminent pending shareholder vote. TAE secured strategic Helium-3 supply agreement with Black Moon Energy Corporation.",
-        "status": "pending"
+        "detail": "Trump Media shareholders approved TAE Technologies merger on December 15, 2026. All regulatory and shareholder approvals secured. Final merger close imminent. Truth Social spinoff cancelled; integrated company structure confirmed. Jeff Woodbury appointed TAE President/COO. Trump Jr. joins board. TAE secured strategic Helium-3 supply agreement with Black Moon Energy Corporation.",
+        "status": "done"
       },
       {
         "date": "LATE 2026",
@@ -226,7 +226,7 @@
         "status": "future"
       }
     ],
-    "last_auto_update": "2026-12-02",
+    "last_auto_update": "2027-01-01",
     "auto_update_summary": "Auto-updated 6/6 companies via Claude + RSS. Locked fields unchanged."
   }
 }
